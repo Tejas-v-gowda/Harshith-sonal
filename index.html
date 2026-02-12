@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Sonal ❤️</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #ff758c, #ff7eb3);
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+section {
+  min-height: 100vh;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1, h2, h3 {
+  margin-bottom: 15px;
+}
+
+p {
+  max-width: 700px;
+  line-height: 1.7;
+  font-size: 18px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 12px 24px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  background: white;
+  color: #ff4f8b;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+img {
+  width: 90%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  margin-bottom: 20px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -10px;
+  font-size: 20px;
+  animation: float 6s infinite;
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: 1; }
+  to { transform: translateY(-100vh); opacity: 0; }
+}
+
+.coupon {
+  background: rgba(255,255,255,0.2);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 10px;
+  width: 90%;
+  max-width: 400px;
+#marriage {
+  position: relative;
+}
+
+#marryNo {
+  position: absolute;
+
+}
+</style>
+</head>
+
+<body>
+
+<section>
+  <h1>Hey Sonal❤️</h1>
+  <p>
+    Before everything… before the memories… before the pictures…  
+    I just want you to know one thing.
+    <br><br>
+    You mean more to me than words can explain 🥺💖
+  </p>
+  <button onclick="next()">Continue 🫶</button>
+</section>
+
+<section>
+  <h2>This is our story ❤️</h2>
+  <p>
+    From teasing and laughing,  
+    to caring and missing,  
+    to getting emotional and choosing each other again…
+    <br><br>
+    You affect me in ways I never expected 😌  
+    The way you look at me,  
+    the way you smile when you know exactly what you’re doing…
+    <br><br>
+    You fit in my arms like you belong there ❤️
+  </p>
+  <button onclick="next()">Show memories 💖</button>
+</section>
+
+<section>
+  <img src="pic1.jpg">
+  <p>
+    <b>13th november 2025</b><br><br>
+    Our first picture… at lord Krishna temple(iskon) ❤️  
+    And yes,  It was our first date!!!!
+    I wished that we should always happy together
+    Little did I know you’d become my favorite person.😄
+  </p>
+  <button onclick="next()">Next 💕</button>
+</section>
+
+<section>
+  <img src="pic2.jpg">
+  <p>
+    <b>31st Jan 2026 🎓💙</b><br><br>
+    It was my graduation day.
+    The chain i gave might be duplicate but my love is as original as pure24k gold. 
+    Laughter, closeness, feelings, memories…  
+    It wasn’t just a day — it was us at our best 💫
+  </p>
+  <button onclick="next()">Next 💕</button>
+</section>
+
+<section>
+  <img src="pic3.jpg">
+  <p>
+    Everyone loves this picture…
+    but only we know how much love is hidden in this moment 😌❤️
+  </p>
+  <button onclick="next()">Next 💕</button>
+</section>
+
+<section>
+  <img src="pic4.jpg">
+  <p>
+    <br><br>
+    Graduation day. Emotional, romance, talks, love......
+    I might find many girls next year but, my heart always finds you ❤️
+  </p>
+  <button onclick="next()">Next 💕</button>
+</section>
+
+<section>
+  <h1>Sonal❤️</h1>
+  <h2>Will you be my Valentine? 🌹</h2>
+  <button onclick="yes()">YES I WILL!!!! 😍❤️</button>
+  <button id="no" onmouseover="moveNo()">urmm… no 🙄</button>
+</section>
+
+<section id="yesSection" style="display:none;">
+  <h1>YAYYYY 💖</h1>
+  <p>
+    I knew you’d say yes 😌  
+    Thank you for choosing me… again and again ❤️
+  </p>
+  <button onclick="next()">Continue 💝</button>
+</section>
+
+<section>
+  <h2>Love Coupons 💝</h2>
+
+  <div class="coupon">💋 Unlimited Kiss Coupon</div>
+  <div class="coupon">🤗 Tight Hug Coupon</div>
+  <div class="coupon">🍨 Date With Me Coupon</div>
+  <div class="coupon">😏 Annoy You On Purpose Coupon</div>
+  <div class="coupon">🌙 Late Night Talk Coupon</div>
+  <div class="coupon">💖 Comfort & Care Coupon</div>
+  <div class="coupon">💫 Forever With You Coupon</div>
+
+  <button onclick="next()">One last thing ❤️</button>
+</section>
+
+<section>
+  <p>
+    Hey babyyy ❤️  
+    Finally baby… you accepted my proposal 😘  
+    I love you sooo much 💋❤️
+    <br><br>
+    The way you smile can change my whole mood,
+    and the way you care makes everything feel warmer and safer.
+    Being with you feels easy, natural, and beautiful  like
+    my heart finally found a place it belongs. You inspire me to be better, 
+   dream bigger, and laugh louder. Honestly, I’m really grateful for you,
+    and I hope you always stand next to me in any situation
+    <br><br>
+   You are the moon of my life as u are really a 
+  great person whom I met in this  small life,
+  I'll try to keep u happy in the whole life wid me
+    <br><br>
+    Never gonna let my ego turn against you and the way
+   I handel ur anger let me only be the reason of ur happy
+   mood and never let me go too far from your life , as ur the
+    grateful choice I made ever be as u are only the ruler of
+    my life but never lev my hand for this life, slap me if ur angry
+   I'll not feel bad but don't lev me when I am in a anger
+   situation or bad mood, hurts a lot when u don't text back fast
+   when I stop the text and lev the conversation at (😖hmm)
+   <br><br>
+   Never gonna lev u in any situations and let the
+   world come against you still I am there for your side
+    Okay baby, if I have hurt you, please forgive me.
+     Let us be very good from this moment itself
+    <br><br>
+    I LOVE YOU SO DAMN MUCH BABYYYY 💖💖💖  
+    <br><br>
+    Happy Valentine’s Day, my favorite person on this earth 😘❤️
+    <br><br>
+    <i>Now come here… I owe you a tight hug and many kisses 😌💞</i>
+  </p>
+
+  <button onclick="showSurprise()">I promise you, babyy ❤️</button>
+<button onclick="alert('Hehe 😌')">No baby sorry, please don’t mind</button>
+</section>
+<section id="surprise" style="display:none;">
+  <h1>I have a surprise for you 👀💖</h1>
+  <p>Do you want it?</p>
+
+  <button onclick="showMarriage()">Yes 😍</button>
+  <button onclick="alert('Too late 😌')">No 🙈</button>
+</section>
+<section id="marriage" class="page hidden">
+  <h1>Will you marry me, babyyy? 💍❤️</h1>
+
+  <button onclick="openSnapchat()">
+    Yes, I will marry you babyyyyy!!!!!! 💖
+  </button>
+
+ <button id="marryNo" onmouseover="moveMarryNo()">
+  No… not interested 😏
+</button>
+
+</section>
+
+<script>
+let index = 0;
+const sections = document.querySelectorAll("section");
+
+function next() {
+  sections[index].style.display = "none";
+  index++;
+  sections[index].style.display = "flex";
+}
+
+function yes() {
+  sections[index].style.display = "none";
+  document.getElementById("yesSection").style.display = "flex";
+}
+
+function moveNo() {
+  const btn = document.getElementById("no");
+  btn.style.position = "absolute";
+  btn.style.top = Math.random() * 80 + "%";
+  btn.style.left = Math.random() * 80 + "%";
+}
+
+setInterval(() => {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤️";
+  heart.style.left = Math.random() * 100 + "vw";
+  document.body.appendChild(heart);
+  setTimeout(() => heart.remove(), 6000);
+}, 500);
+function showSurprise() {
+  document.getElementById("surprise").style.display = "flex";
+  document.getElementById("surprise").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+
+function showMarriage() {
+  document.getElementById("surprise").style.display = "none";
+  document.getElementById("marriage").style.display = "flex";
+}
+
+function moveMarryNo() {
+  const btn = document.getElementById("marryNo");
+  const parent = btn.parentElement;
+
+  const maxX = parent.clientWidth - btn.offsetWidth;
+  const maxY = parent.clientHeight - btn.offsetHeight;
+
+  btn.style.left = Math.random() * maxX + "px";
+  btn.style.top = Math.random() * maxY + "px";
+}
+
+
+function openSnapchat() {
+  window.location.href = "https://www.snapchat.com/add/harshithgj24";
+}
+</script>
+
+</body>
+</html>
